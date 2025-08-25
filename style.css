@@ -1,0 +1,63 @@
+/* body {
+    background: linear-gradient(135deg, #2c3e50, #4ca1af);
+    font-family: Arial, sans-serif;
+    display: flex; justify-content: center; align-items: center;
+    height: 100vh; margin: 0; color: white;
+}
+.chat-container {
+    width: 400px; background: #fff; color: #333;
+    border-radius: 15px; box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+    display: flex; flex-direction: column; overflow: hidden;
+}
+.chat-header {
+    background: #4ca1af; padding: 15px; font-size: 18px; font-weight: bold; text-align: center; color: white;
+}
+.chat-box {
+    flex: 1; padding: 10px; overflow-y: auto; background: #f7f7f7;
+}
+.msg { margin: 5px 0; padding: 8px 12px; border-radius: 8px; max-width: 80%; }
+.user { background: #4ca1af; color: white; align-self: flex-end; }
+.bot { background: #ddd; color: black; align-self: flex-start; }
+.input-area { display: flex; }
+input { flex: 1; padding: 10px; border: none; outline: none; }
+button { padding: 10px; border: none; background: #4ca1af; color: white; cursor: pointer; }
+button:hover { background: #357f89; }
+.diss-btn {
+    background: #e74c3c; border-radius: 0; font-size: 14px;
+} */
+
+
+
+
+
+
+
+
+<style>
+.avatar-section {
+  width: 40%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #111; /* dark bg for contrast */
+  position: relative;
+  padding: 20px;
+}
+
+.avatar-section img {
+  width: 80%;      /* resize image */
+  height: auto;    /* maintain aspect ratio */
+  border-radius: 50%; /* make circular */
+  box-shadow: 0 0 25px rgba(255, 0, 100, 0.7); /* neon glow */
+  border: 5px solid #fff;
+}
+
+.avatar-section::after {
+  content: 'Jarvis Assistant';
+  position: absolute; bottom: 15px; left: 50%;
+  transform: translateX(-50%);
+  background: rgba(0,0,0,0.6);
+  color: #fff; padding: 6px 12px; border-radius: 15px;
+  font-weight: 600; font-size: 16px;
+}
+</style>
